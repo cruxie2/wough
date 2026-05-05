@@ -19,21 +19,21 @@ public class AssignmentOne {
     }
 
     public boolean thisMethodReturnsFalse() {
-        throw new RuntimeException("I'm not implemented!");
+        return false;
     }
 
     public void thisMethodPrintsCrux() {
-        throw new RuntimeException("I'm not implemented!");
+        System.out.println("Crux");
     }
 
     // https://codehs.com/tutorial/evelyn/printing-in-java
     public void thisMethodPrintsCruxWithoutNewline() {
-        throw new RuntimeException("I'm not implemented!");
-    }
+        System.out.print("Cr"); System.out.print("ux");
+    } 
 
     // https://www.w3schools.com/Java/java_methods_return.asp
     public int thisMethodSubtractsTwoNumbers(int x, int y) {
-        throw new RuntimeException("I'm not implemented!");
+        return x - y;
     }
 
     // This method returns pi! To two digits at LEAST

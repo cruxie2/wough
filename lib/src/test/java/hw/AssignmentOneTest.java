@@ -73,6 +73,12 @@ class AssignmentOneTest {
         assertEquals(5, result);
     }
 
+    @Test void thisMethodSubtractsTwoNumbersSubtractsTwoNumbersCruxieTest() {
+        AssignmentOne classUnderTest = new AssignmentOne();
+        int result = classUnderTest.thisMethodSubtractsTwoNumbers(69,420 );
+        assertEquals(-351, result);
+    }
+
     @Test void thisMethodSubtractsTwoNumbersSubtractsPositiveAndNegative() {
         AssignmentOne classUnderTest = new AssignmentOne();
         int result = classUnderTest.thisMethodSubtractsTwoNumbers(45, -10);
